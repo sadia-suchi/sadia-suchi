@@ -72,10 +72,3 @@ MSc and BSc in Soil, Water and Environment, University of Dhaka, Bangladesh
 - **Bangladesh Soil Club** (2020–2021): Vice President, and General Secretary of the University of Dhaka Chapter
 
 **Languages:** Bengali (native), English (C2), Finnish (A1, studying)
-
-## Where this is heading
-
-I want to understand how soil, water and vegetation interact at the scale of a whole catchment. Two questions interest me most:
-
-- **Peatland rewetting:** how do water quality and carbon pathways change once a drained peatland is rewetted? My interest began with an Aalto University group project with the John Nurminen Foundation (2024) on prioritising peatland sites for rewetting, where I identified the Sustainable Development Goals that could benefit.
-- **Water storage:** how do vegetation and soil together control it? Next I plan to repeat the lidar workflow with open laser scanning data from the National Land Survey of Finland, then link canopy structure to plant-available water.
